@@ -45,3 +45,12 @@ Toda interacción con repositorios remotos debe realizarse estrictamente por SSH
 Para garantizar la seguridad operacional en la terminal del usuario, la ejecución de esta metodología debe estar vinculada obligatoriamente a habilidades de gobernanza:
 1.  **Activación de `clarifica-una-a-una`:** Antes de instalar software en lote, modificar variables de entorno globales en `.zshrc` o aplicar configuraciones de sistema defaults de macOS, el agente debe evaluar ambigüedades. Si hay alternativas de stack o versiones, se debe invocar obligatoriamente a la skill `clarifica-una-a-una` para hacer preguntas de opción múltiple una a la vez al desarrollador antes de escribir archivos o ejecutar comandos.
 2.  **Uso de `premortem`:** Antes de proponer comandos de purga profunda en el disco o en la memoria del sistema, se debe correr un análisis rápido de fallas (Premortem) para asegurar que el sistema no interrumpa servicios locales críticos activos (ej: bases de datos o servidores locales de desarrollo).
+3.  **Uso de `/refutar`:** Antes de construir, planear o reportar sobre un *claim heredado* (una cifra, un "ya funciona/live", un dato de otro agente o reporte, o un supuesto sobre el modelo/herramienta), se debe intentar **refutarlo primero**: re-correr la query, el comando E2E, o la fuente primaria. Es un **gate, no un caveat** — el intento de refutar va ANTES y bloquea lo que se construye encima. *Anti-racionalización*: antes de incriminar el modelo o la herramienta por una falla, refutar la atribución; muchas veces la causa raíz fue indisciplina metodológica (no leer, no premortem), no la capacidad del modelo.
+
+### 2.5. Gate de Arranque (leer antes de operar)
+Antes de operar en cualquier sistema documentado (repositorio con `CLAUDE.md`, `docs/` o manuales técnicos, memoria de sesiones previas), el **paso 0 obligatorio** es:
+1.  Leer el `CLAUDE.md` del sistema + los manuales en `docs/` + la memoria relevante del tema.
+2.  Cruzar la memoria contra la fuente: si un método documentado parece vigente, verificarlo contra el script/manual real (`/refutar` si hay duda).
+3.  Solo después de leer, actuar.
+
+*Lección (2026-07):* tratar la memoria como "recordatorio de fondo" y operar a ciegas generó desvíos evitables (improvisar sin leer el pipeline homologado, deployar sin leer que el script hace `rm -rf`). La metodología debe ser **gate determinista**, no opt-in: lo opt-in se omite bajo presión de entrega. Métrica: ≤1 desvío evitable por intervención (baseline: 4 en una sesión sin gate).
