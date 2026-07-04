@@ -54,3 +54,14 @@ Antes de operar en cualquier sistema documentado (repositorio con `CLAUDE.md`, `
 3.  Solo después de leer, actuar.
 
 *Lección (2026-07):* tratar la memoria como "recordatorio de fondo" y operar a ciegas generó desvíos evitables (improvisar sin leer el pipeline homologado, deployar sin leer que el script hace `rm -rf`). La metodología debe ser **gate determinista**, no opt-in: lo opt-in se omite bajo presión de entrega. Métrica: ≤1 desvío evitable por intervención (baseline: 4 en una sesión sin gate).
+
+---
+
+## 3. Variante Linux
+
+Para entornos **Linux (Ubuntu/Debian)** existe un repo hermano con los scripts equivalentes
+(apt + NodeSource, `ss`, `free`, `~/.cache`) y la doctrina CPMAI/Premortem consolidada:
+
+👉 [`varelaia/metodologia-terminal-linux`](https://github.com/varelaia/metodologia-terminal-linux)
+
+Selecciona la variante por SO: `uname -s` → `Darwin` usa este repo; `Linux` usa el hermano.

@@ -38,6 +38,9 @@ mkdir -p ~/.claude/skills/metodologia-terminal-macos
 cp -R * ~/.claude/skills/metodologia-terminal-macos/
 ```
 
+> **¿Usas Linux (Ubuntu/Debian)?** Existe un repo hermano con scripts equivalentes y la
+> doctrina CPMAI/Premortem consolidada: [`varelaia/metodologia-terminal-linux`](https://github.com/varelaia/metodologia-terminal-linux).
+
 ---
 
 ## 3. Instrucciones de Uso de los Scripts
