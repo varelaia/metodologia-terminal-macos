@@ -1,5 +1,9 @@
 <p align="center"><img src="assets/banner.svg" alt="metodologia-terminal-macos — Varela Insights" width="100%"></p>
-<p align="center">![macOS](https://img.shields.io/badge/macos-zsh%20%2B%20Homebrew-0a0e1a?style=flat-square) ![MIT](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square) [![Varela Insights](https://img.shields.io/badge/by-Varela%20Insights-6aa0ff?style=flat-square)](https://www.varelainsights.com/)</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/macos-zsh%20%2B%20Homebrew-0a0e1a?style=flat-square" alt="macOS">
+  <img src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square" alt="MIT">
+  <a href="https://www.varelainsights.com/"><img src="https://img.shields.io/badge/by-Varela%20Insights-6aa0ff?style=flat-square" alt="Varela Insights"></a>
+</p>
 
 # Metodología de Terminal macOS (CPMAI + Premortem)
 
