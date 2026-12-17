@@ -1,7 +1,6 @@
 #!/bin/zsh
 
 # Script interactivo paso a paso para instalar Homebrew y dependencias de Antigravity en macOS
-# Guardado en /Users/yarelyvarela/Code/instalar_entorno.sh
 
 # Colores para salida en terminal
 GREEN='\033[0;32m'
@@ -84,15 +83,14 @@ else
     brew install git
 fi
 
-# B) Node.js (necesario para el ecosistema y dependencias JavaScript del CLI)
+# B) Node.js opcional para proyectos JavaScript.
 if command -v node &>/dev/null; then
-    echo -e "✓ Node.js ya está instalado en el sistema."
     node --version
 else
-    echo -e "Instalando Node.js (versión 20 LTS) via Homebrew..."
-    brew install node@20
-    # Enlazar node@20 en el shell
-    brew link --overwrite node@20
+    read -r -p "¿Instalar Node para proyectos JavaScript? [s/N]: " instalar_node
+    case "$instalar_node" in
+        s|S) brew install node ;;
+    esac
 fi
 
 # C) Curl y herramientas de red adicionales

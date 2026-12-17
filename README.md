@@ -13,6 +13,15 @@ Está estructurado como una **Skill de desarrollo activa y cargable** para ser u
 
 ---
 
+
+## Ruta corta para terminales de IA
+
+Elige [Claude Code](https://github.com/varelaia/Claude-Installer), [Antigravity](https://github.com/varelaia/antigravity-installer), [Codex](https://developers.openai.com/codex/cli/) o [GLM](https://github.com/varelaia/glm-cli). Los instaladores de Claude y Antigravity descargan clientes nativos. Node es opcional para proyectos JavaScript.
+
+Consulta la arquitectura con `uname -m`, la versión con `sw_vers -productVersion` y Rosetta con `sysctl -in sysctl.proc_translated` (1 indica traducción). El instalador nativo de Claude requiere macOS 13+ y Antigravity 12+. Para Big Sur y Monterey existe la ruta heredada de Claude 2.1.112 con Node 22.23.2 para Intel o Apple Silicon. La verificación de esa ruta en hardware sigue pendiente. Antigravity guarda la sesión de cada usuario en el llavero de macOS.
+
+Comprueba el cliente instalado con `claude --version`, `agy --version` o `codex --version`. Después inicia sesión y pide una respuesta breve para verificar la cuenta. Puedes instalar los [skills públicos en español](https://github.com/varelaia/claude-skills-public) sobre la misma cuenta.
+
 ## 1. Estructura del Repositorio
 
 *   [`SKILL.md`](file:///Users/yarelyvarela/Code/metodologia-terminal-macos/SKILL.md): Define las instrucciones y objetivos de la skill para agentes.
